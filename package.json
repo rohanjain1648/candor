@@ -1,0 +1,55 @@
+{
+  "name": "candor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Candor: a fitting room that renders while you browse and checks every try-on for colour, pattern and you. Built on the Clothsy AI try-on API.",
+  "license": "MIT",
+  "packageManager": "pnpm@11.2.2",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "node scripts/vision-assets.mjs && next dev --port 3200",
+    "build": "node scripts/vision-assets.mjs && next build",
+    "start": "next start --port 3200",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "assets:prep": "tsx scripts/prep-assets.mts",
+    "clothsy:smoke": "tsx --env-file=.env scripts/clothsy-smoke.mts",
+    "assets:generate": "node scripts/generate-assets.mjs scripts/asset-spec.json assets/raw"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "1.4.0",
+    "clothsy-ai": "0.1.1",
+    "clsx": "^2.1.1",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.91.0",
+    "motion": "^15.0.2",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "^0.35.6",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.2",
+    "jsdom": "^31.3.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

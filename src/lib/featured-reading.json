@@ -1,0 +1,63 @@
+{
+  "garment": "camel-trench",
+  "person": "/models/coach-example.jpg",
+  "result": "/samples/coach-example--camel-trench.jpg",
+  "measuredAt": "2026-12-16T05:26:36.307Z",
+  "report": {
+    "score": 86,
+    "grade": "trustworthy",
+    "headline": "Faithful to the garment and to you.",
+    "dims": [
+      {
+        "id": "color",
+        "label": "Garment colour",
+        "score": 83,
+        "value": "ΔE₀₀ 7.2",
+        "note": "Shown lighter (about 23%) than the product photo. The swatch shows the real colour."
+      },
+      {
+        "id": "pattern",
+        "label": "Pattern and texture",
+        "score": 74,
+        "value": "69% match",
+        "note": "Pattern and texture carried through from the product photo."
+      },
+      {
+        "id": "identity",
+        "label": "Still you",
+        "score": 92,
+        "value": "SSIM 0.88",
+        "note": "Your face is unchanged."
+      },
+      {
+        "id": "pose",
+        "label": "Same pose",
+        "score": 91,
+        "value": "drift 4.1%",
+        "note": "Same pose and proportions as your photo."
+      },
+      {
+        "id": "background",
+        "label": "Background",
+        "score": 99,
+        "value": "ΔE₀₀ 1.1",
+        "note": "Background untouched."
+      }
+    ],
+    "color": {
+      "garmentHex": "#be8a59",
+      "resultHex": "#e6b073",
+      "deltaE": 7.168152786061166,
+      "note": "Shown lighter (about 23%) than the product photo. The swatch shows the real colour."
+    }
+  },
+  "swatches": {
+    "deltaE": 6.189748464981598,
+    "dL": 14.000087922675476,
+    "dC": 3.933851586248906
+  },
+  "coverage": 0.9038461538461537,
+  "faceSsim": 0.8840044497749917,
+  "poseDrift": 0.041116055057128446,
+  "backgroundDelta": 1.085772067721881
+}

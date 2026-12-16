@@ -1,0 +1,200 @@
+[
+  {
+    "id": "olive-bomber",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 11,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a olive green hooded parka jacket with a silver front zip, drawstring hood and two flap pockets, hip length, long sleeves, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "kind": "garment",
+    "id": "field-parka",
+    "space": "qwen",
+    "seed": 7,
+    "aspect": "3:4",
+    "steps": 8,
+    "prompt": "Professional e-commerce product photo of a sage green hooded parka jacket with a drawstring hood, full-length silver zip and two flap pockets, upper thigh length, long sleeves, shown on a cream dress form, front view, centered, isolated on a plain light grey seamless background, soft even studio lighting, photorealistic. No person, no text, no logo."
+  },
+  {
+    "id": "camel-trench",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 12,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a camel beige double-breasted trench coat with a tied waist belt, knee length, long sleeves, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "crimson-knit",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 13,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a crimson red cable-knit crew-neck wool sweater with long sleeves, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "cobalt-oxford",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 14,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a cobalt blue cotton oxford button-down shirt with long sleeves, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "blush-tee",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 15,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a blush pink cotton crew-neck t-shirt with short sleeves, relaxed fit, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "breton-stripe",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 16,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a navy blue and white horizontal striped Breton cotton top with a boat neckline and long sleeves, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "denim-jacket",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 17,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a light-wash blue denim trucker jacket with metal buttons and two chest pockets, long sleeves, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "emerald-blouse",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 18,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a emerald green silk satin blouse with a V neckline and long sleeves, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "mustard-cardigan",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 19,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a mustard yellow chunky knit button-front cardigan with long sleeves, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "floral-midi",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 20,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a flowing midi dress with a small red and pink floral print on a cream background, short puff sleeves and a square neckline, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "black-slip",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 21,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a black satin slip dress with thin straps and a cowl neckline, midi length, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "ivory-kurta",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 22,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a ivory white cotton kurta tunic with delicate white chikankari embroidery on the front, mandarin collar, three-quarter sleeves, knee length, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "indigo-jeans",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 23,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a pair of dark indigo straight-leg denim jeans, waist to ankles, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "charcoal-trousers",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 24,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a pair of charcoal grey wide-leg tailored trousers with front pleats, waist to ankles, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "plaid-blazer",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 25,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a grey and black glen plaid single-breasted blazer with notch lapels and long sleeves, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "sage-skirt",
+    "kind": "garment",
+    "space": "flux",
+    "seed": 26,
+    "width": 1024,
+    "height": 1360,
+    "prompt": "Professional e-commerce product photo of a sage green pleated midi skirt, shown on an invisible ghost mannequin, front view, centered with white margin around it, isolated on a pure white seamless background, soft even studio lighting, crisp fabric texture, photorealistic. No person, no hanger, no text, no logo."
+  },
+  {
+    "id": "asha",
+    "kind": "model",
+    "space": "flux",
+    "seed": 101,
+    "width": 1024,
+    "height": 1536,
+    "prompt": "Full-length studio photo of a 32-year-old South Asian woman with long dark hair, centered in the frame, standing straight and facing the camera, both arms straight down at her sides slightly away from the body with hands visible, feet hip-width apart, wearing a plain fitted white t-shirt, slim black trousers and white sneakers, friendly neutral expression, whole body visible from head to shoes, plain light grey seamless background, soft even lighting, photorealistic."
+  },
+  {
+    "id": "kofi",
+    "kind": "model",
+    "space": "flux",
+    "seed": 102,
+    "width": 1024,
+    "height": 1536,
+    "prompt": "Full-length studio photo of a 28-year-old Black man with short hair, centered in the frame, standing straight and facing the camera, both arms straight down at his sides slightly away from the body with hands visible, feet hip-width apart, wearing a plain fitted white t-shirt, slim black trousers and white sneakers, friendly neutral expression, whole body visible from head to shoes, plain light grey seamless background, soft even lighting, photorealistic."
+  },
+  {
+    "id": "mei",
+    "kind": "model",
+    "space": "flux",
+    "seed": 103,
+    "width": 1024,
+    "height": 1536,
+    "prompt": "Full-length studio photo of a 45-year-old East Asian woman with a shoulder-length bob, centered in the frame, standing straight and facing the camera, both arms straight down at her sides slightly away from the body with hands visible, feet hip-width apart, wearing a plain fitted white t-shirt, slim black trousers and white sneakers, friendly neutral expression, whole body visible from head to shoes, plain light grey seamless background, soft even lighting, photorealistic."
+  },
+  {
+    "id": "daniel",
+    "kind": "model",
+    "space": "flux",
+    "seed": 104,
+    "width": 1024,
+    "height": 1536,
+    "prompt": "Full-length studio photo of a 55-year-old white man with grey hair and a broad, heavier build, centered in the frame, standing straight and facing the camera, both arms straight down at his sides slightly away from the body with hands visible, feet hip-width apart, wearing a plain fitted white t-shirt, slim black trousers and white sneakers, friendly neutral expression, whole body visible from head to shoes, plain light grey seamless background, soft even lighting, photorealistic."
+  },
+  {
+    "id": "lucia",
+    "kind": "model",
+    "space": "flux",
+    "seed": 105,
+    "width": 1024,
+    "height": 1536,
+    "prompt": "Full-length studio photo of a 35-year-old plus-size Latina woman with curly dark hair, centered in the frame, standing straight and facing the camera, both arms straight down at her sides slightly away from the body with hands visible, feet hip-width apart, wearing a plain fitted white t-shirt, slim black trousers and white sneakers, friendly neutral expression, whole body visible from head to shoes, plain light grey seamless background, soft even lighting, photorealistic."
+  }
+]

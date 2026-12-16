@@ -1,0 +1,165 @@
+@import 'tailwindcss';
+
+/*
+ * Candor's surfaces are neutral on purpose: garment colour is judged here, and colour-viewing
+ * standards (ISO 3664) call for a neutral grey surround so the page doesn't tint what you see.
+ * Ink is a blue-black marking ink; the one accent is tape-measure yellow.
+ */
+@theme {
+  --color-booth: #e5e5e5;
+  --color-well: #d6d6d6;
+  --color-card: #ffffff;
+  --color-rule: #c2c2c2;
+  --color-ink: #18213a;
+  --color-ink-soft: #4a5168;
+  --color-tape: #f2c230;
+  --color-tape-deep: #c99b12;
+  --color-pass: #1e6b47;
+  --color-close: #8a5a00;
+  --color-check: #b4302a;
+
+  --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+
+  --text-lede: 1.3125rem;
+  --text-lede--line-height: 1.45;
+  --text-display: clamp(2.375rem, 1.6rem + 2.9vw, 3.75rem);
+  --text-display--line-height: 1.02;
+  --text-reading: clamp(2.75rem, 2rem + 2.4vw, 4rem);
+  --text-reading--line-height: 1;
+}
+
+/* Archivo's width axis carries the type system: expanded like a woven label for display,
+   condensed for readings and figures, normal for reading text. */
+@utility wd-expanded {
+  font-variation-settings: 'wdth' 125;
+}
+@utility wd-wide {
+  font-variation-settings: 'wdth' 112;
+}
+@utility wd-condensed {
+  font-variation-settings: 'wdth' 72;
+}
+@utility wd-narrow {
+  font-variation-settings: 'wdth' 86;
+}
+
+@layer base {
+  html {
+    /* Keeps focused and scrolled-to items clear of the fitting-room bar fixed along the bottom. */
+    scroll-padding-bottom: 7rem;
+    background: var(--color-booth);
+    color: var(--color-ink);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.5;
+    min-height: 100dvh;
+  }
+  ::selection {
+    background: var(--color-tape);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding: 0.625rem 1.25rem;
+    border-radius: 999px;
+    font-weight: 650;
+    font-variation-settings: 'wdth' 100;
+    line-height: 1.2;
+    transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease, transform 120ms ease;
+    cursor: pointer;
+    user-select: none;
+  }
+  .btn:active {
+    transform: translateY(1px);
+  }
+  .btn:disabled,
+  .btn[aria-disabled='true'] {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+  }
+  .btn-primary {
+    background: var(--color-tape);
+    color: var(--color-ink);
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: #f6cf4e;
+  }
+  .btn-ink {
+    background: var(--color-ink);
+    color: #fff;
+  }
+  .btn-ink:hover:not(:disabled) {
+    background: #2a3554;
+  }
+  .btn-line {
+    border: 1.5px solid var(--color-ink);
+    color: var(--color-ink);
+    background: transparent;
+  }
+  .btn-line:hover:not(:disabled) {
+    background: rgb(24 33 58 / 0.06);
+  }
+  .link {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+  .link:hover {
+    text-decoration-thickness: 2px;
+  }
+  /* Card stock: square-cornered white with a hairline edge; no drop shadows. */
+  .card {
+    background: var(--color-card);
+    border: 1px solid var(--color-rule);
+    border-radius: 3px;
+  }
+  .figure {
+    font-variant-numeric: tabular-nums;
+    font-variation-settings: 'wdth' 72;
+  }
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
